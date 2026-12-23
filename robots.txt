@@ -1,0 +1,5 @@
+# All pages may be crawled. The book Unlawful Laws lists its pages in its own sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://dan-li-o.github.io/3body/sitemap.xml
